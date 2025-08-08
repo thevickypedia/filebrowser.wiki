@@ -1,0 +1,1 @@
+1. Detect mounted directories and display individual capacity in the UI
